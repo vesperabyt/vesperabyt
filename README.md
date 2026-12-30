@@ -16,3 +16,10 @@ My main stack is React, Three.js and WebGPU, with a lot of plain JavaScript and 
 - [Physics Tree](https://github.com/vesperabyt/physics-tree) — the same idea, with the great equations of physics. [Live demo](https://physics-tree-en.pages.dev/)
 
 Everything here is open source. Try a demo first, then look at the code if you're curious how it works.
+
+## WebGPU experiments
+
+- [webgpu-plasma-ball](https://github.com/vesperabyt/webgpu-plasma-ball) — a plasma globe with branching lightning filaments. [Live demo](https://webgpu-plasma-ball.pages.dev/)
+- [webgpu-cyber-path](https://github.com/vesperabyt/webgpu-cyber-path) — data flowing through glowing angular tubes. [Live demo](https://webgpu-cyber-path.pages.dev/)
+- [webgpu-light-sphere](https://github.com/vesperabyt/webgpu-light-sphere) — hundreds of pulsing light bars on a sphere. [Live demo](https://webgpu-light-sphere.pages.dev/)
+- [webgpu-topographic-trails](https://github.com/vesperabyt/webgpu-topographic-trails) — topographic contour lines with traveling light particles. [Live demo](https://webgpu-topographic-trails.pages.dev/)
