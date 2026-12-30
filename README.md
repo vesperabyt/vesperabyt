@@ -1,22 +1,18 @@
-# Hi, I'm Vespera 👋
+# Vespera
 
-I build playful, visual tools that run entirely in your browser — vanilla HTML, CSS and JavaScript, no backend, no installs. Music, poetry, portraits, hand-tracking instruments and interactive science art.
+I build interactive things for the browser. Most of my work sits somewhere between music, poetry and visual experiments, and I like tools that people can just open and play with, no installs and no sign-up.
 
-## ✨ Featured projects
+My main stack is React, Three.js and WebGPU, with a lot of plain JavaScript and Web Audio mixed in depending on the project.
 
-| Project | What it does | Live demo |
-| --- | --- | --- |
-| 🎵 [Song Emotions](https://github.com/vesperabyt/song-emotions) | Upload a song and watch its mood change every few seconds, with PDF/video export | [Try it](https://song-emotions.pages.dev/) |
-| 🌙 [Moon & Sun](https://github.com/vesperabyt/moon-sun-tool) | Turn two texts into an animated sky scene with a moon, a sun and your poem | [Try it](https://moon-sun-tool.pages.dev/) |
-| ✋ [Binary Air Control](https://github.com/vesperabyt/binary-air-control) | Play music in the air with webcam hand-tracking | [Try it](https://air-control-tool.pages.dev/) |
-| ✍️ [Word Portrait](https://github.com/vesperabyt/word-portrait) | Rebuild a photo entirely out of your own words | [Try it](https://word-portrait-tool.pages.dev/) |
-| 🔢 [Binary Portrait](https://github.com/vesperabyt/binary-portrait) | Hide a secret message inside a binary-digit portrait | [Try it](https://binary-portrait-tool.pages.dev/) |
-| 🖥️ [Slide Studio](https://github.com/vesperabyt/slide-studio) | A full presentation editor and player in a single HTML file | [Try it](https://slide-studio-tool.pages.dev/) |
-| 🎄 [Math Tree](https://github.com/vesperabyt/math-tree) | A Christmas tree decorated with famous maths formulas | [Try it](https://math-tree-en.pages.dev/) |
-| ⚛️ [Physics Tree](https://github.com/vesperabyt/physics-tree) | The same tree, decorated with the great equations of physics | [Try it](https://physics-tree-en.pages.dev/) |
+## Projects
 
-## 🛠️ What I work with
+- [Song Emotions](https://github.com/vesperabyt/song-emotions) — upload a song and see how its mood shifts as it plays, with PDF and video export. [Live demo](https://song-emotions.pages.dev/)
+- [Moon & Sun](https://github.com/vesperabyt/moon-sun-tool) — two texts become an animated sky scene with a moon, a sun and your poem, exportable as image, video or a standalone file. [Live demo](https://moon-sun-tool.pages.dev/)
+- [Binary Air Control](https://github.com/vesperabyt/binary-air-control) — a hand-tracking instrument you play in the air through your webcam. [Live demo](https://air-control-tool.pages.dev/)
+- [Word Portrait](https://github.com/vesperabyt/word-portrait) — rebuilds a photo entirely out of your own words. [Live demo](https://word-portrait-tool.pages.dev/)
+- [Binary Portrait](https://github.com/vesperabyt/binary-portrait) — hides a secret message inside a portrait made of binary digits. [Live demo](https://binary-portrait-tool.pages.dev/)
+- [Slide Studio](https://github.com/vesperabyt/slide-studio) — a presentation editor and player that lives in a single HTML file. [Live demo](https://slide-studio-tool.pages.dev/)
+- [Math Tree](https://github.com/vesperabyt/math-tree) — a Christmas tree decorated with famous maths formulas. [Live demo](https://math-tree-en.pages.dev/)
+- [Physics Tree](https://github.com/vesperabyt/physics-tree) — the same idea, with the great equations of physics. [Live demo](https://physics-tree-en.pages.dev/)
 
-`JavaScript` · `Canvas` · `Web Audio API` · `Creative Coding` · `Generative Art` · `HTML/CSS`
-
-Everything here is open source — open a demo, play with it, then peek at the code. Stars and feedback are always welcome ⭐
+Everything here is open source. Try a demo first, then look at the code if you're curious how it works.
