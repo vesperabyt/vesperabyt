@@ -13,6 +13,7 @@ My main stack is React, Three.js and WebGPU, with a lot of plain JavaScript and 
 - [Binary Portrait](https://github.com/vesperabyt/binary-portrait) — hides a secret message inside a portrait made of binary digits. [Live demo](https://binary-portrait-tool.pages.dev/)
 - [Slide Studio](https://github.com/vesperabyt/slide-studio) — a presentation editor and player that lives in a single HTML file. [Live demo](https://slide-studio-tool.pages.dev/)
 - [Math Tree](https://github.com/vesperabyt/math-tree) — a Christmas tree decorated with famous maths formulas. [Live demo](https://math-tree-en.pages.dev/)
+- [Tarot Studio](https://github.com/vesperabyt/tarot-studio) — a full tarot reading in the browser, with video and PDF export. [Live demo](https://tarot-studio-tool.pages.dev/)
 - [Physics Tree](https://github.com/vesperabyt/physics-tree) — the same idea, with the great equations of physics. [Live demo](https://physics-tree-en.pages.dev/)
 
 Everything here is open source. Try a demo first, then look at the code if you're curious how it works.
