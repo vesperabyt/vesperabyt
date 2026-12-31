@@ -6,6 +6,8 @@ My main stack is React, Three.js and WebGPU, with a lot of plain JavaScript and 
 
 ## Projects
 
+- [Memory Garden](https://github.com/vesperabyt/memory-garden) — write a memory and watch it bloom into a particle flower in your own garden, with day and night scenes and a bouquet of all your memories. [Live demo](https://memory-garden-tool.pages.dev/)
+- [Music Time Machine](https://github.com/vesperabyt/music-time-machine) — pick a year from 1950 to 2026 and hear how that era sounded, synthesized live with that decade's instruments. [Live demo](https://music-time-machine-tool.pages.dev/)
 - [Song Emotions](https://github.com/vesperabyt/song-emotions) — upload a song and see how its mood shifts as it plays, with PDF and video export. [Live demo](https://song-emotions.pages.dev/)
 - [Moon & Sun](https://github.com/vesperabyt/moon-sun-tool) — two texts become an animated sky scene with a moon, a sun and your poem, exportable as image, video or a standalone file. [Live demo](https://moon-sun-tool.pages.dev/)
 - [Binary Air Control](https://github.com/vesperabyt/binary-air-control) — a hand-tracking instrument you play in the air through your webcam. [Live demo](https://air-control-tool.pages.dev/)
